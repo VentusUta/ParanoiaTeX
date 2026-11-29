@@ -10,7 +10,3 @@
 ## 版权
 
 此文作者为[雨狸](https://space.bilibili.com/605473)。该仓库中所包含的文件仅将原文用XeTeX排版，版权应归属原作者。
-
-此仓库包含数个排版中所用的字体文件（fonts目录下），它们的版权是：
-
-- LXGWNeoZhiSong.ttf、LXGWNeoXiHei.ttf：[IPA Font License Agreement v1.0](https://moji.or.jp/ipafont/license/)
